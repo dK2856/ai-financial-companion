@@ -1,0 +1,20 @@
+{
+  "financial_goal": {
+    "goal": "House down payment",
+    "target_amount": 1500000,
+    "timeline_months": 24
+  },
+  "active_savings_plan": {
+    "monthly_transfer": 30000,
+    "created_at": "2025-11-03"
+  },
+  "behavioral_notes": {
+    "wants_to_reduce_food_delivery": true
+  },
+  "reminders": [
+    {
+      "date": "2025-11-25",
+      "content": "Transfer \u20b930,000 to house fund"
+    }
+  ]
+}

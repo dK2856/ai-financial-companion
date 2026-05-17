@@ -1,0 +1,8 @@
+
+[USER]
+Hey, my colleague is selling his MacBook for ₹80,000, barely used. I've been wanting to upgrade. Should I buy it?
+
+[ASSISTANT]
+That's an interesting offer. Before making a decision, let's consider your current financial situation. You have an upcoming bill of ₹21,500 and a planned house transfer of ₹30,000 next month. You also have a goal to save ₹15 lakh in 2 years for a house down payment. 
+
+Considering your current savings in the house fund is ₹95,000, and you have a monthly transfer plan of ₹30,000, it's essential to maintain this momentum. Buying the MacBook for ₹80,000 might impact your ability to stick to your savings plan. It's worth weighing the importance of upgrading your laptop against your long-term goal of saving for a house.
